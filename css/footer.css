@@ -1,0 +1,29 @@
+.footer{
+    background-color: #F3D7B7;
+    padding: 71px
+}
+.display{
+    display: flex;
+    align-items: center;
+    gap: 154px;
+    justify-content: space-between;
+}
+.foa{
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: black;
+}
+.fona{
+    width: 338px;
+    height: 20px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.figfo{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
